@@ -1,4 +1,4 @@
-viam-sdk>=0.85.0
+viam-sdk>=0.86.1
 numpy>=1.24
 Pillow>=10.0
 typing_extensions>=4.0
